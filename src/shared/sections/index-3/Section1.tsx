@@ -17,7 +17,7 @@ const AVATARS = [
     "/assets/imgs/template/avatar/avatar-19.webp",
 ];
 
-const TAGS = ["[ Conversion-focused ]", "[ Data-driven ]", "[ Built for scale ]", "[ User-centric ]", "[Future-proof]"];
+const TAGS = ["[ AI-powered solutions ]", "[ Full-stack development ]", "[ RAG & intelligent search ]", "[ Agentic workflows ]", "[ Production-minded ]"];
 
 export default function Section1() {
     return (
@@ -46,29 +46,15 @@ export default function Section1() {
                             <div className="ripple-image ripples rounded-4 overflow-hidden">
                                 <img
                                     className="img-cover"
-                                    src="/assets/imgs/pages/img-54.webp"
-                                    alt="Klarus AI"
+                                    src="https://images.unsplash.com/photo-1534665482403-a909d0d97c67?auto=format&fit=crop&w=900&q=85"
+                                    alt="AI engineering workstation"
                                     width={400}
                                     height={300} loading="lazy" />
                             </div>
                             <div className="testimonial-content p-3">
                                 <h6 className="fw-400 reveal-text py-3">
-                                    &ldquo; Real experiences. Real results. Hear from clients who&apos;ve gained clarity, confidence, and financial growth. &rdquo;
+                                    &ldquo;Practical engineering, thoughtful AI integration, and products built around real user needs.&rdquo;
                                 </h6>
-                                <div className="testimonial-author d-flex align-items-start mb-0 gap-2">
-                                    <div className="testimonial-left-img size-30 rounded-2 overflow-hidden">
-                                        <img
-                                            src="/assets/imgs/template/avatar/avatar-6.webp"
-                                            alt="Klarus AI"
-                                            width={30}
-                                            height={30}
-                                            className="img-cover" loading="lazy" />
-                                    </div>
-                                    <div className="testimonial-content">
-                                        <h6 className="testimonial-content-author-name fw-600 mb-0 fz-font-md">Hannah Lee</h6>
-                                        <p className="testimonial-content-author-position m-0 fz-font-label">Creative Director</p>
-                                    </div>
-                                </div>
                             </div>
                         </div>
                     </div>
@@ -76,8 +62,8 @@ export default function Section1() {
                     <div className="col-xxl-4 col-lg-5 align-self-center order-1 order-lg-2">
                         <span className="at-btn common-black text-uppercase bg-transparent mb-10 rounded-0 p-0">
                             <span className="text-uppercase">
-                                <span className="text-1">Performance Marketing Agency</span>
-                                <span className="text-2">Performance Marketing Agency</span>
+                                <span className="text-1">Applied AI & Full-Stack Development</span>
+                                <span className="text-2">Applied AI & Full-Stack Development</span>
                             </span>
                             <i>
                                 {ARROW_SVG}
@@ -85,31 +71,31 @@ export default function Section1() {
                             </i>
                         </span>
                         <h1 className="fw-900 lh-1 mt-10">
-                            Marketing <br /> That Delivers <br /> Real <span className="theme-primary">Value</span>
+                            Building AI <br /> That Solves <br /> Real <span className="theme-primary">Problems</span>
                         </h1>
                         <p className="fz-font-lg neutral-500 mb-65 mt-25">
-                            We help ambitious brands acquire customers, increase conversions, and scale revenue through data-driven marketing strategies.
+                            I build practical AI-powered applications, intelligent workflows, and full-stack products—from idea and architecture to deployment.
                         </p>
                         <div className="d-flex flex-wrap align-items-center gap-4">
                             <div className="at-btn-group at_fade_anim" data-delay=".4" data-fade-from="bottom" data-ease="bounce">
-                                <Link to="/portfolio-1" className="at-btn-circle">
+                                <Link to="/projects" className="at-btn-circle">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 16 15" fill="none">
                                         <path d="M0.0001297 8.99993L0 3.00407e-05L2 0L2.0001 6.99993L12.1719 7.00003L8.22224 3.05027L9.63644 1.63606L16.0003 8.00003L9.63644 14.364L8.22224 12.9497L12.1719 9.00003L0.0001297 8.99993Z" fill="currentColor" />
                                     </svg>
                                 </Link>
-                                <Link to="/portfolio-1" className="at-btn z-index-1">
-                                    View latest projects
+                                <Link to="/projects" className="at-btn z-index-1">
+                                    View my projects
                                 </Link>
-                                <Link to="/portfolio-1" className="at-btn-circle">
+                                <Link to="/projects" className="at-btn-circle">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 16 15" fill="none">
                                         <path d="M0.0001297 8.99993L0 3.00407e-05L2 0L2.0001 6.99993L12.1719 7.00003L8.22224 3.05027L9.63644 1.63606L16.0003 8.00003L9.63644 14.364L8.22224 12.9497L12.1719 9.00003L0.0001297 8.99993Z" fill="currentColor" />
                                     </svg>
                                 </Link>
                             </div>
-                            <Link to="/pricing" className="at-btn common-black border-bottom-900 text-uppercase bg-transparent rounded-0 p-0 pb-2">
+                            <Link to="/contact-2" className="at-btn common-black border-bottom-900 text-uppercase bg-transparent rounded-0 p-0 pb-2">
                                 <span className="text-uppercase">
-                                    <span className="text-1">View Pricing Plan </span>
-                                    <span className="text-2">View Pricing Plan </span>
+                                    <span className="text-1">Get in touch</span>
+                                    <span className="text-2">Get in touch</span>
                                 </span>
                                 <i>
                                     {ARROW_SVG}
@@ -129,15 +115,15 @@ export default function Section1() {
                         <div className="p-relative rounded-4 fix cilent-word-wide changeless">
                             <img
                                 className="img-cover"
-                                src="/assets/imgs/pages/img-55.webp"
-                                alt="Klarus AI"
+                                src="/assets/imgs/pages/hashmat-hero.webp"
+                                alt="Hashmat Raza"
                                 width={500}
                                 height={400} loading="lazy" />
                             <div className="cilent-word-wide-content p-absolute bottom-0 end-0 m-lg-5 m-md-4 m-4">
                                 <span className="fw-800 fz-font-3xl neutral-900">
-                                    <OdometerCounter count={16} suffix="K+" className="text-nowrap" />
+                                    <OdometerCounter count={3} suffix="+" className="text-nowrap" />
                                 </span>
-                                <h6 className="fz-font-md">Clients word-wide</h6>
+                                <h6 className="fz-font-md">End-to-end AI projects</h6>
                                 <div className="position-relative d-flex align-items-center gap-2">
                                     {AVATARS.map((src, i) => (
                                         <div key={src} className={`avatar ${AVATAR_CLASSES[i]}`}>

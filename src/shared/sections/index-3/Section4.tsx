@@ -20,11 +20,11 @@ const NAV_ARROW = (
 );
 
 const NAV_ITEMS = [
-    { num: "01", title: "Performance Marketing" },
-    { num: "02", title: "SEO & Content Growth" },
-    { num: "03", title: "Rate Optimization" },
-    { num: "04", title: "Marketing Automation" },
-    { num: "05", title: "Analytics & Attribution" },
+    { num: "01", title: "AI Application Development" },
+    { num: "02", title: "RAG & Intelligent Search" },
+    { num: "03", title: "AI Agents & Automation" },
+    { num: "04", title: "Full-Stack Web Development" },
+    { num: "05", title: "Backend Systems & APIs" },
 ];
 
 const ICON_1 = (
@@ -60,33 +60,33 @@ const ICON_5 = (
 const SCROLL_ITEMS = [
     {
         icon: ICON_1,
-        title: "Paid ads across Google, Meta, TikTok, LinkedIn",
-        bullets: ["Campaign strategy & planning", "Ad creative & copy testing", "Audience targeting & retargeting", "Budget optimization & scaling", "ROAS & CPA optimization"],
-        img: "/assets/imgs/pages/img-58.webp",
+        title: "LLM-powered features using modern model APIs",
+        bullets: ["AI workflow design and implementation", "Structured outputs and prompt engineering", "Retrieval-augmented generation pipelines", "Evaluation, guardrails, and response verification", "Context management and model integration"],
+        img: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=900&q=85",
     },
     {
         icon: ICON_2,
-        title: "Search visibility that compounds over time",
-        bullets: ["Keyword research & search intent mapping", "On-page SEO optimization", "Content strategy & editorial planning", "Technical SEO audits", "Link building & authority growth"],
-        img: "/assets/imgs/pages/img-59.webp",
+        title: "Search systems built for relevant information retrieval",
+        bullets: ["Document processing and text chunking", "Embeddings and vector search", "Pinecone and FAISS integration", "Hybrid retrieval concepts and ranking", "Grounded answers from indexed knowledge"],
+        img: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=85",
     },
     {
         icon: ICON_3,
-        title: "Optimization – Turning high-intent traffic into loyal",
-        bullets: ["Funnel analysis & user behavior tracking", "Landing page optimization", "A/B testing & experimentation", "UX & messaging refinement", "Conversion tracking setup"],
-        img: "/assets/imgs/pages/img-60.webp",
+        title: "Agentic workflows that coordinate multi-step tasks",
+        bullets: ["LangGraph-based orchestration", "Tool calling and API integrations", "Stateful workflow design", "Human-in-the-loop review and verification", "Tracing and debugging with LangSmith"],
+        img: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85",
     },
     {
         icon: ICON_4,
-        title: "Scale campaigns with smart workflows",
-        bullets: ["Email & lifecycle automation", "CRM integration & setup", "Lead scoring & segmentation", "Automated nurturing flows", "Campaign performance triggers"],
-        img: "/assets/imgs/pages/img-61.webp",
+        title: "Build responsive applications from frontend to backend",
+        bullets: ["React and Next.js interfaces", "FastAPI and Node.js backend services", "MongoDB and PostgreSQL data layers", "Authentication, authorization, and API design", "Docker-based development and deployment"],
+        img: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=85",
     },
     {
         icon: ICON_5,
-        title: "Track what truly drives long-term revenue performance",
-        bullets: ["GA4 & event tracking setup", "Multi-touch attribution modeling", "Dashboard & reporting systems", "Funnel & cohort analysis", "Data-driven optimization insights"],
-        img: "/assets/imgs/pages/img-62.webp",
+        title: "Reliable backend services for AI applications",
+        bullets: ["Asynchronous task processing with Celery", "Redis for caching and coordination", "Rate limiting and controlled AI requests", "Database-backed application workflows", "Testing, logging, and error handling"],
+        img: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85",
     },
 ];
 
@@ -98,8 +98,8 @@ export default function Section4() {
                     <div className="col-xxl-10 col-12">
                         <span className="at-btn common-black text-uppercase bg-transparent mb-10 rounded-0 p-0">
                             <span className="text-uppercase">
-                                <span className="text-1">What we do</span>
-                                <span className="text-2">What we do</span>
+                                <span className="text-1">What I do</span>
+                                <span className="text-2">What I do</span>
                             </span>
                             <i>
                                 {ARROW_SVG}
@@ -108,19 +108,19 @@ export default function Section4() {
                         </span>
                         <h3 className="reveal-text mb-0">
                             <RevealText>
-                                We turn ideas into high-impact digital solutions that attract customers, boost conversions, and accelerate sustainable growth.
+                                I turn complex ideas into useful digital products by combining full-stack engineering with LLMs, retrieval systems, and agentic workflows.
                             </RevealText>
                         </h3>
                     </div>
                     <div className="col-xxl-4 col-12 d-flex justify-content-lg-end">
                         <div className="at-btn-group at_fade_anim" data-delay=".4" data-fade-from="bottom" data-ease="bounce">
-                            <Link to="/portfolio-1" className="at-btn-circle">
+                            <Link to="/projects" className="at-btn-circle">
                                 {ARROW_CIRCLE}
                             </Link>
-                            <Link to="/portfolio-1" className="at-btn z-index-1">
-                                View latest projects
+                            <Link to="/projects" className="at-btn z-index-1">
+                                View my projects
                             </Link>
-                            <Link to="/portfolio-1" className="at-btn-circle">
+                            <Link to="/projects" className="at-btn-circle">
                                 {ARROW_CIRCLE}
                             </Link>
                         </div>

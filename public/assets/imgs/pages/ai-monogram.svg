@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="63" height="69" viewBox="0 0 63 69" fill="none">
+  <defs>
+    <linearGradient id="ac" x1="0" y1="0" x2="63" y2="69" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff7a3d"/>
+      <stop offset="1" stop-color="#ff3d00"/>
+    </linearGradient>
+  </defs>
+  <rect width="63" height="69" rx="16" fill="url(#ac)"/>
+  <text x="31.5" y="45" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" fill="#ffffff">HR</text>
+</svg>

@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import PortfolioCard2 from "@/shared/cards/PortfolioCard2";
 import RevealText from "@/shared/effects/RevealText";
 
-// Home 3 Section 6 - Case Studies / Portfolio area
+// Home 3 Section 6 - Projects / Portfolio area
 
 const ARROW_SVG = (
     <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -26,95 +26,97 @@ const CASE_STUDIES = [
     {
         classList: "col-lg-6",
         link: "/portfolio-details-2",
+        liveLink: "https://markaz-ecommers.vercel.app/",
         linkCase: "#",
-        img: "/assets/imgs/pages/img-63.webp",
-        category: "ui design",
-        headline: "+72% ROAS in 90 days",
+        img: "/assets/imgs/pages/project-markaz.png",
+        category: "AI-powered marketplace · Multimodal AI",
+        headline: "Intelligent product discovery across text and images",
         description:
-            "We restructured paid campaigns, refined audience targeting, and optimized creatives to drive higher returns while reducing wasted ad spend.",
-        title: "Ecommerce Brand",
+            "Built a MERN marketplace with an AI Stylist, CLIP-based image understanding, Pinecone retrieval, and Groq-powered recommendations.",
+        title: "Markaz AI",
+        skills: "React, Vite, Node.js, Express, MongoDB Atlas, Socket.IO, Redis, Pinecone, CLIP, BGE embeddings, Docker, Kubernetes",
+        projectId: "markaz",
         featured: true,
     },
     {
         classList: "col-lg-6",
         link: "/portfolio-details-2",
+        liveLink: "https://insight-stream-news.vercel.app/",
         linkCase: "#",
-        img: "/assets/imgs/pages/img-64.webp",
-        category: "Growth",
-        headline: "3× qualified leads in 4 months",
+        img: "/assets/imgs/pages/project-insightstream.png",
+        category: "Applied AI · RAG · NLP",
+        headline: "Turn news into searchable, contextual intelligence",
         description:
-            "We restructured paid campaigns, refined audience targeting, and optimized creatives to drive higher returns while reducing wasted ad spend.",
-        title: "SaaS Startup",
+            "Built a news intelligence platform with Python and LangChain, using embeddings and semantic retrieval to answer natural-language questions with relevant article context and automated summaries.",
+        title: "InsightStream",
+        skills: "Python, LangChain, embeddings, vector search, RAG, LLMs, NLP",
+        projectId: "insightstream",
         featured: false,
     },
     {
         classList: "col-lg-6",
         link: "/portfolio-details-2",
+        liveLink: "https://medcura-patient.vercel.app/",
         linkCase: "#",
-        img: "/assets/imgs/pages/img-65.webp",
-        category: "Conversion",
-        headline: "–38% Cost per acquisition",
+        img: "/assets/imgs/pages/project-medcura.png",
+        category: "Full-Stack · Healthcare · AI",
+        headline: "Appointment booking and video consultations with doctors",
         description:
-            "We restructured paid campaigns, refined audience targeting, and optimized creatives to drive higher returns while reducing wasted ad spend.",
-        title: "Fintech Platform",
+            "Developed a healthcare platform with doctor discovery, appointment scheduling, Stripe payments, Jitsi video consultations, role-based dashboards, and a medical-focused AI assistant.",
+        title: "Medcura",
+        skills: "React, Node.js, Express, MongoDB, Stripe, Jitsi, Cloudinary, JWT, Groq API",
+        projectId: "medcura",
         featured: false,
     },
     {
         classList: "col-lg-6",
         link: "/portfolio-details-2",
+        liveLink: "https://lnkd.in/dqAWsfqH",
         linkCase: "#",
-        img: "/assets/imgs/pages/img-66.webp",
-        category: "Brand",
-        headline: "+41% conversion rate",
+        img: "/assets/imgs/pages/project-ai-content-detector.jpg",
+        category: "Machine Learning · Deep Learning · Full-Stack",
+        headline: "Hybrid detection of AI-generated content",
         description:
-            "We restructured paid campaigns, refined audience targeting, and optimized creatives to drive higher returns while reducing wasted ad spend.",
-        title: "B2B Service Company",
+            "Developed a hybrid AI content detector combining fine-tuned RoBERTa, Random Forest, and K-Nearest Neighbors with weighted voting, calibrated probabilities, sentence-level highlighting, and PDF/DOCX support. Containerized and deployed on AWS with GitHub Actions.",
+        title: "AI Content Detector",
+        skills: "RoBERTa, Random Forest, KNN, Python, Flask, React, Vite, Docker, AWS ECS Fargate, EC2, GitHub Actions",
+        projectId: "detector",
         featured: false,
     },
     {
         classList: "col-lg-6",
         link: "/portfolio-details-2",
+        liveLink: "https://lnkd.in/du9-MNb7",
         linkCase: "#",
-        img: "/assets/imgs/pages/img-67.webp",
-        category: "Performance",
-        headline: "+54% revenue growth YoY",
-        description:
-            "We restructured paid campaigns, refined audience targeting, and optimized creatives to drive higher returns while reducing wasted ad spend.",
-        title: "DTC Brand",
-        featured: false,
-    },
-    {
-        classList: "col-lg-6",
-        link: "/portfolio-details-2",
-        linkCase: "#",
-        img: "/assets/imgs/pages/img-68.webp",
-        category: "Performance",
-        headline: "$1.4M revenue in 6 months",
-        description:
-            "We restructured paid campaigns, refined audience targeting, and optimized creatives to drive higher returns while reducing wasted ad spend.",
-        title: "Global Brand",
+        img: "/assets/imgs/pages/project-wearly.png",
+        category: "Fashion E-commerce · Full-Stack",
+        headline: "A personalized fashion shopping experience",
+        description: "Built a responsive fashion e-commerce site from scratch with product browsing, shopping cart, and user session management.",
+        title: "Wearly",
+        skills: "MongoDB, Express, React, Node.js, Redux, Tailwind CSS",
+        projectId: "wearly",
         featured: false,
     },
 ];
 
 const TAGS = [
-    "[ Conversion-focused ]",
-    "[ Data-driven ]",
-    "[ Built for scale ]",
-    "[ User-centric ]",
-    "[Future-proof]",
+    "[ AI-powered solutions ]",
+    "[ Full-stack development ]",
+    "[ RAG & intelligent search ]",
+    "[ Agentic workflows ]",
+    "[ Production-minded ]",
 ];
 
 export default function Section6() {
     return (
-        <div className="sec-6-home-3 portfolio-area bg-neutral-50 pt-120">
+        <div id="projects" className="sec-6-home-3 portfolio-area bg-neutral-50 pt-120">
             <div className="container">
                 <div className="row g-4 align-items-end mb-40">
                     <div className="col-lg-8">
                         <span className="at-btn common-black text-uppercase bg-transparent mb-10 rounded-0 p-0">
                             <span className="text-uppercase">
-                                <span className="text-1">CASE STUDIES</span>
-                                <span className="text-2">CASE STUDIES</span>
+                                <span className="text-1">PROJECTS</span>
+                                <span className="text-2">PROJECTS</span>
                             </span>
                             <i>
                                 {ARROW_SVG}
@@ -122,7 +124,7 @@ export default function Section6() {
                             </i>
                         </span>
                         <h3 className="reveal-text mb-0">
-                            <RevealText>Real Results. Proven Impact.</RevealText>
+                            <RevealText>Practical Work. Real Engineering.</RevealText>
                         </h3>
                     </div>
                     <div className="col-xxl-3 col-lg-4 ms-auto d-flex justify-content-lg-end">
@@ -132,13 +134,13 @@ export default function Section6() {
                             data-fade-from="bottom"
                             data-ease="bounce"
                         >
-                            <Link className="at-btn-circle" to="/portfolio-2">
+                            <Link className="at-btn-circle" to="/#projects">
                                 {ARROW_CIRCLE}
                             </Link>
-                            <Link className="at-btn z-index-1" to="/portfolio-2">
-                                Explore all case studies
+                            <Link className="at-btn z-index-1" to="/#projects">
+                                Explore my projects
                             </Link>
-                            <Link className="at-btn-circle" to="/portfolio-2">
+                            <Link className="at-btn-circle" to="/#projects">
                                 {ARROW_CIRCLE}
                             </Link>
                         </div>
@@ -157,10 +159,12 @@ export default function Section6() {
                             headline={item.headline}
                             description={item.description}
                             linkCase={item.linkCase}
+                            liveLink={item.liveLink}
+                            link={`/portfolio-details-2?project=${item.projectId}`}
                             featuredHtml={
                                 item.featured ? (
                                     <span className="alt-portfolio-tag bg-theme-primary px-3 py-2 rounded-pill p-absolute top-0 end-0 m-4 fz-10 fw-600 text-white">
-                                        FEATURED CASE
+                                        FEATURED PROJECT
                                     </span>
                                 ) : undefined
                             }

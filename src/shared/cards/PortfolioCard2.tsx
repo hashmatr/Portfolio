@@ -16,6 +16,7 @@ export type PortfolioCard2Props = {
   headline: string;
   description: string;
   linkCase: string;
+  liveLink?: string;
   featuredHtml?: ReactNode;
 };
 
@@ -28,6 +29,7 @@ export default function PortfolioCard2({
   headline,
   description,
   linkCase,
+  liveLink,
   featuredHtml,
 }: PortfolioCard2Props) {
   return (
@@ -46,6 +48,7 @@ export default function PortfolioCard2({
             <p className="text-white fz-font-md mb-0 mt-10 text-truncate-3 des pr-250">{description}</p>
           </div>
         </span>
+        {liveLink && <a className="project-live-link" href={liveLink} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>Open live project ↗</a>}
         {featuredHtml}
       </Link>
       <div className="alt-portfolio-content d-flex justify-content-between">

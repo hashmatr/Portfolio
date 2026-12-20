@@ -1,5 +1,8 @@
+import { FormEvent, useState } from "react";
 import { Link } from "react-router-dom";
 // Home 3 Section 12 - Newsletter
+
+const TARGET_EMAIL = "hashmatraza.contact@gmail.com";
 
 const ARROW_SVG = (
     <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -23,6 +26,50 @@ const ARROW_SUBMIT_SVG = (
 );
 
 export default function Section12() {
+    const [email, setEmail] = useState("");
+    const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
+    const [feedback, setFeedback] = useState("");
+
+    const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
+        e.preventDefault();
+        const trimmedEmail = email.trim();
+        if (!trimmedEmail || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail)) {
+            setStatus("error");
+            setFeedback("Please enter a valid email address.");
+            return;
+        }
+
+        setStatus("submitting");
+        setFeedback("");
+
+        try {
+            const response = await fetch(`https://formsubmit.co/ajax/${TARGET_EMAIL}`, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                    Accept: "application/json",
+                },
+                body: JSON.stringify({
+                    email: trimmedEmail,
+                    _subject: "New Portfolio Connection / Subscriber",
+                    message: `${trimmedEmail} submitted their email from your portfolio.`,
+                    _template: "table",
+                }),
+            });
+
+            if (!response.ok) {
+                throw new Error("Request failed");
+            }
+
+            setStatus("success");
+            setFeedback("Thanks! Your email has been sent.");
+            setEmail("");
+        } catch {
+            setStatus("error");
+            setFeedback("Something went wrong. Please try again in a moment.");
+        }
+    };
+
     return (
         <section className="home-3-section-12 pb-100">
             <div className="container">
@@ -41,35 +88,57 @@ export default function Section12() {
                         <div className="col-lg-5">
                             <span className="at-btn common-black bg-transparent mb-10 rounded-0 p-0">
                                 <span className="text-uppercase">
-                                    <span className="text-1">newsletter</span>
-                                    <span className="text-2">newsletter</span>
+                                    <span className="text-1">Let&apos;s connect</span>
+                                    <span className="text-2">Let&apos;s connect</span>
                                 </span>
                                 <i>
                                     {ARROW_SVG}
                                     {ARROW_SVG}
                                 </i>
                             </span>
-                            <h2>Stay ahead</h2>
+                            <h2>Follow my work</h2>
                             <p className="fz-font-xl mb-0">
-                                Get practical insights, trends, and strategies we use <br />to help brands grow—delivered
-                                monthly, no spam.
+                                Project notes, technical learnings, and practical insights from building AI-powered applications.
                             </p>
                         </div>
                         <div className="col-lg-4 ms-auto align-self-end">
-                            <div className="input-subscribe p-relative changeless">
-                                <input placeholder="Enter you mail .." type="email" className="w-100 bg-neutral-0" />
+                            <form className="input-subscribe p-relative changeless" onSubmit={handleSubmit} noValidate>
+                                <input
+                                    placeholder="Your email address"
+                                    type="email"
+                                    name="email"
+                                    value={email}
+                                    onChange={(e) => {
+                                        setEmail(e.target.value);
+                                        if (status !== "idle") setStatus("idle");
+                                    }}
+                                    disabled={status === "submitting"}
+                                    required
+                                    className="w-100 bg-neutral-0"
+                                    aria-label="Your email address"
+                                />
                                 <button
-                                    type="button"
+                                    type="submit"
+                                    disabled={status === "submitting"}
                                     className="p-absolute end-0 top-50 bg-neutral-900 rounded-3 size-56 translate-middle-y me-3"
                                     aria-label="Subscribe"
                                 >
                                     {ARROW_SUBMIT_SVG}
                                 </button>
-                            </div>
+                            </form>
+                            {feedback && (
+                                <p
+                                    className={`mb-0 pt-10 fz-font-sm ${status === "error" ? "text-danger" : "text-success"}`}
+                                    role="status"
+                                    aria-live="polite"
+                                >
+                                    {feedback}
+                                </p>
+                            )}
                             <p className="mb-0 pt-20">
-                                By clicking the button, you are <br /> agreeing with our{" "}
+                                By getting in touch, you agree to the site&apos;s{" "}
                                 <Link to="#" className="neutral-900">
-                                    Term & Conditions
+                                    Terms & Conditions
                                 </Link>
                             </p>
                         </div>

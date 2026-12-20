@@ -8,8 +8,8 @@ const SOCIAL_ARROW = (
 
 const socialLinks = [
   {
-    name: "Twitter",
-    href: "#",
+    name: "GitHub",
+    href: "https://github.com/hashmatr",
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 16 15" fill="none">
         <path fillRule="evenodd" clipRule="evenodd" d="M0 0H5.25L8.98421 5.21053L13.5 0H15.5L9.8895 6.47368L16 15H10.75L7.01579 9.7895L2.5 15H0.5L6.11053 8.52632L0 0ZM11.5204 13.5L2.92043 1.5H4.47957L13.0796 13.5H11.5204Z" fill="currentColor" />
@@ -17,8 +17,8 @@ const socialLinks = [
     ),
   },
   {
-    name: "Facebook",
-    href: "#",
+    name: "LinkedIn",
+    href: "https://www.linkedin.com/in/hashmat-raza/",
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
         <path d="M12.4024 18V11.0344H14.7347L15.0838 8.3265H12.4024V6.59765C12.4024 5.81364 12.62 5.27934 13.7443 5.27934L15.1783 5.27867V2.85676C14.9302 2.82382 14.0791 2.75006 13.0888 2.75006C11.0213 2.75006 9.606 4.01198 9.606 6.32952V8.3265H7.2677V11.0344H9.606V18H1C0.44772 18 0 17.5523 0 17V1C0 0.44772 0.44772 0 1 0H17C17.5523 0 18 0.44772 18 1V17C18 17.5523 17.5523 18 17 18H12.4024Z" fill="currentColor" />
@@ -26,7 +26,7 @@ const socialLinks = [
     ),
   },
   {
-    name: "Linkedin",
+    name: "LinkedIn",
     href: "#",
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
@@ -62,15 +62,15 @@ export default function Footer3() {
           <div className="row g-5 pb-45">
             <div className="col-lg-3 col-md-8">
               <div className="footer-3-logo">
-                <h1 className="fz-120 mb-0 text-scale-anim text-white fw-500">
-                  <Link to="/" className="text-white text-decoration-none">
-                    Klarus AI
+                <h1 className="footer-3-logo-title mb-0 text-white fw-500" style={{ fontSize: "clamp(3.25rem, 6vw, 5.5rem)", lineHeight: 0.95, paddingInline: "0.08em", marginLeft: "0.35rem" }}>
+                  <Link to="/index-3" className="text-white text-decoration-none">
+                    Hashmat<br />Raza
                   </Link>
                 </h1>
               </div>
               <div className="alt-footer-social-item w-75 pt-50">
                 <ul>
-                  {socialLinks.map(({ name, href, icon }) => (
+                  {socialLinks.slice(0, 2).map(({ name, href, icon }) => (
                     <li key={name}>
                       <a href={href}>
                         <span className="d-flex align-items-center gap-2">
@@ -98,19 +98,10 @@ export default function Footer3() {
               <div className="d-flex flex-column gap-3">
                 <span className="d-block fz-font-label neutral-0 opacity-50 text-uppercase">GET IN TOUCH</span>
                 <h6 className="text-white mb-2 fw-medium">
-                  <a href="tel:+2125557398" className="text-white text-decoration-none">+212-555-7398</a>
+                  <a href="tel:+923115732241" className="text-white text-decoration-none">0311-5732241</a>
                 </h6>
                 <h6 className="text-white mb-2">
-                  <a href="mailto:info@klarus.io" className="text-white text-decoration-none">info@klarus.io</a>
-                </h6>
-              </div>
-              <div className="d-flex flex-column gap-3 mt-60">
-                <span className="d-block fz-font-label neutral-0 opacity-50 text-uppercase">OFFICE</span>
-                <h6 className="text-white mb-2">
-                  <a href="#" className="text-white text-decoration-none">
-                    245 Fifth Avenue, Suite 1800 <br />
-                    New York, NY 10016, USA
-                  </a>
+                  <a href="mailto:hashmatraza.contact@gmail.com" className="text-white text-decoration-none">hashmatraza.contact@gmail.com</a>
                 </h6>
               </div>
             </div>
@@ -119,19 +110,9 @@ export default function Footer3() {
                 <span className="d-block fz-font-label neutral-0 opacity-50 text-uppercase mb-3">QUICK LINKS</span>
                 <div className="alt-footer-link-item col-6">
                   <ul>
-                    <li className="mb-15"><Link to="/">Home</Link></li>
-                    <li className="mb-15"><Link to="/about-1">About</Link></li>
-                    <li className="mb-15"><Link to="/portfolio-1">Works</Link></li>
-                    <li className="mb-15"><Link to="/archive-1">Blog</Link></li>
-                    <li className="mb-15"><Link to="/contact-1">Contact</Link></li>
-                  </ul>
-                </div>
-                <div className="alt-footer-link-item col-6">
-                  <ul>
-                    <li className="mb-15"><Link to="/product-archive">Shop</Link></li>
-                    <li className="mb-15"><Link to="/pricing">Pricing</Link></li>
-                    <li className="mb-15"><Link to="/product-cart">Cart</Link></li>
-                    <li className="mb-15"><Link to="/product-checkout">Checkout</Link></li>
+                    <li className="mb-15"><Link to="/index-3">Home</Link></li>
+                    <li className="mb-15"><Link to="/archive-4">Blog</Link></li>
+                    <li className="mb-15"><Link to="/contact-2">Contact</Link></li>
                   </ul>
                 </div>
               </div>
@@ -159,7 +140,7 @@ export default function Footer3() {
                 <div className="at-footer-widget alt-footer-link-item-wrap border-top-opacity pt-4">
                   <div className="alt-footer-link-item">
                     <ul className="d-flex flex-wrap align-items-center justify-content-between text-center gap-1">
-                      <li><span className="fz-font-md neutral-0 opacity-50">Klarus AI © 2026</span></li>
+                      <li><span className="fz-font-md neutral-0 opacity-50">Hashmat Raza © 2026</span></li>
                       <li><a href="#" className="fz-font-md neutral-0 opacity-50">Privacy Policy</a></li>
                       <li><a href="#" className="fz-font-md neutral-0 opacity-50">Terms of Use</a></li>
                       <li><a href="#" className="fz-font-md neutral-0 opacity-50">Refund Policy</a></li>

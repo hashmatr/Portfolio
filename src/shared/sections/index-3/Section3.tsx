@@ -32,7 +32,7 @@ export default function Section3() {
                         <div className="row g-xxl-5 g-4">
                             <div className="col-xxl-5 col-lg-12 col-md-5 col-12 d-lg-none d-xxl-block">
                                 <div className="img-left ripple-image ripples">
-                                    <img src="/assets/imgs/pages/img-56.webp" alt="Klarus AI" width={325} height={335} className="img-cover" loading="lazy" />
+                                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=85" alt="Software engineers collaborating" width={325} height={335} className="img-cover" loading="lazy" />
                                 </div>
                             </div>
                             <div className="col-xxl-7 col-lg-12 col-md-7 col-12">
@@ -42,7 +42,7 @@ export default function Section3() {
                                         <h4 className="reveal-text">Trusted by fast-growing brands worldwide</h4>
                                     </div>
                                     <div className="img-right">
-                                        <img src="/assets/imgs/pages/img-57.webp" alt="Klarus AI" width={470} height={350} loading="lazy" />
+                                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85" alt="Computer hardware and circuitry" width={470} height={350} loading="lazy" />
                                     </div>
                                 </div>
                             </div>

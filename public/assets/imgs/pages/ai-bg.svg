@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1920" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0a0f1f"/>
+      <stop offset="1" stop-color="#1a1040"/>
+    </linearGradient>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" stroke="#ffffff" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1560 200) rotate(90) scale(520)">
+      <stop stop-color="#ff5a1f" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 900) rotate(90) scale(480)">
+      <stop stop-color="#7c3aed" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  <rect width="1920" height="1080" fill="url(#glow2)"/>
+  <g stroke="#7c3aed" stroke-opacity=".4" stroke-width="2">
+    <path d="M0 240H320L400 160H760"/>
+    <path d="M1920 820H1560L1480 900H1120"/>
+    <path d="M200 1080V860L280 780H560"/>
+    <path d="M1700 0V220L1620 300H1320"/>
+  </g>
+  <g fill="#a78bfa" fill-opacity=".8">
+    <circle cx="760" cy="160" r="6"/>
+    <circle cx="1120" cy="900" r="6"/>
+    <circle cx="560" cy="780" r="6"/>
+    <circle cx="1320" cy="300" r="6"/>
+  </g>
+  <g fill="#ff7a3d" fill-opacity=".8">
+    <circle cx="400" cy="160" r="4"/>
+    <circle cx="1480" cy="900" r="4"/>
+  </g>
+</svg>

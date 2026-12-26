@@ -67,7 +67,7 @@ export default function Section3() {
                                                             decoding="async"
                                                             className="dark-mode-invert"
                                                             src={logoSrc(num)}
-                                                            alt="Klarus AI"
+                                                            alt="Hashmat Raza portfolio"
                                                             width={100}
                                                             height={40} loading="lazy" />
                                                     </span>
@@ -98,7 +98,7 @@ export default function Section3() {
                                                             decoding="async"
                                                             className="dark-mode-invert"
                                                             src={logoSrc(num)}
-                                                            alt="Klarus AI"
+                                                            alt="Hashmat Raza portfolio"
                                                             width={100}
                                                             height={40} loading="lazy" />
                                                     </span>

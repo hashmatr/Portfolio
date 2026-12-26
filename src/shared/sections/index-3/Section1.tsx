@@ -130,7 +130,7 @@ export default function Section1() {
                                             <img
                                                 className="img-cover"
                                                 src={src}
-                                                alt="Klarus AI"
+                                                alt="Hashmat Raza portfolio"
                                                 width={56}
                                                 height={56} loading="lazy" />
                                         </div>
